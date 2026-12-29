@@ -1,0 +1,32 @@
+# Private notes: not part of the environment.
+research/
+
+# Local state.
+.venv
+.venv.nosync
+__pycache__/
+*.pyc
+.pytest_cache/
+outputs/
+.claude-flow/
+.swarm/
+agentdb.rvf
+agentdb.rvf.idmap.json
+ruvector.db
+
+# Raw rollout traces (large); the reports in baselines/ are kept.
+baselines/runs/
+
+# Raw judge transcripts (large); the judge reports are kept.
+judge/transcripts/
+judge/runs/
+
+# Local copies of earlier versions, and logs.
+backups/
+*.log
+
+# Tool state and builds.
+.claude/
+.prime/
+dist/
+.DS_Store

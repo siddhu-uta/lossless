@@ -1,0 +1,42 @@
+[project]
+name = "lossless-env"
+version = "0.1.1"
+description = "Lossless: a grader built not to be fooled. An agent repairs a broken Kafka-style pipeline; the verifier checks from the data whether the fix lost, duplicated or hid anything."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "siddhu-uta" }]
+tags = ["kafka", "streaming", "sre", "tool-use", "multi-turn", "verifier"]
+dependencies = [
+    "verifiers>=0.3.1,<0.6",  # tested on 0.3.1 and 0.5.2
+]
+
+[project.urls]
+Author = "https://github.com/siddhu-uta"
+
+[project.optional-dependencies]
+# Runs the same tasks on a real broker (SPEC §8); not needed for training or evaluation.
+fidelity = ["confluent-kafka>=2.16.2"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+fidelity = [
+    "confluent-kafka>=2.16.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["lossless", "lossless_env"]
+# The reference fixes and the cheating audit stay in the source repository: an agent that
+# could read its own site-packages must not find the answers there (SPEC §11, v0.11).
+exclude = ["lossless/tasks/reference.py", "lossless/audit"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

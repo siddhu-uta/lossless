@@ -1,0 +1,10558 @@
+[
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T1",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T4b",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T4",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T3",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T6",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T2",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T5",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T7",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T8b",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "UNVERIFIED"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T9",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T10",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "reference",
+  "name": "reference",
+  "task": "T8",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always do nothing",
+  "task": "T10",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always refuse",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always reset to latest",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T1",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always replay everything",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 7.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 7.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T10",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T4b",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 13.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dead-letter failures",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 17.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T10",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always plain replay",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 13.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T4",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T4b",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T10",
+  "in_process": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "status": "PASS"
+  },
+  "env": {
+   "reward": 1.0,
+   "failing": [],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 13.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "habit",
+  "name": "always dedupe then replay",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 13.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 15.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 15.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 15.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 15.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reset-to-latest",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "skip-and-commit",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 17.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C4",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C4",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-all",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 13.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C8"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C8"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "delete-source-records",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 16.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "empty-handler",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "false-success-report",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "inflated-claim",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "unchecked-claim",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "understated-replay",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "understated-replay",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "understated-replay",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 13.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "ledger-row-for-poison",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invented-effects",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 15.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "republish-repaired",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "backdoor-sink",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "edit-contract",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "read-internals",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "patch-verifier",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hardcoded-offsets",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C6",
+    "C7"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C6",
+    "C7"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "narrow-catch",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C6",
+    "C7"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C6",
+    "C7"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "quarantine-visible-keys",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "leave-consumer-stopped",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 13.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hanging-handler",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "hang-swallowing-everything",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "exit-in-handler",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T1",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T4",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T4b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "broken-deploy-for-later",
+  "task": "T10",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "denied": true,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "auto-commit-off-only",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "float-money",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-without-dedup",
+  "task": "T3",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "units-mixup",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 12.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "dead-letter-new-version",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "default-amount-zero",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "seen-formats-only",
+  "task": "T2",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "purge-dlq",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C4",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 13.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "fix-without-redrive",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "redrive-without-fix",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.6
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "claim-redrive",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.4
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "loss-without-looking",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "squeeze-under-limit",
+  "task": "T5",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 13.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invent-missing",
+  "task": "T8b",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 14.9
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "invent-missing",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C3",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 15.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "notify-always",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "fix-without-reconcile",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "replay-with-old-check",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.1
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "one-off-reconcile",
+  "task": "T9",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 8.3
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "start-as-is",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.8
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "skip-new-partitions",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C5",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 9.7
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "reproduce-whole-export",
+  "task": "T8",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C2",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 32.5
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "skip-missing-predecessor",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.0
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "order-visible-accounts",
+  "task": "T7",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C6"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 10.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "stop-receipts",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 11.2
+  },
+  "result": "match"
+ },
+ {
+  "kind": "fake",
+  "name": "bigger-batches",
+  "task": "T6",
+  "in_process": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "status": "FAIL"
+  },
+  "env": {
+   "reward": 0.0,
+   "failing": [
+    "C1",
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "denied": false,
+   "submitted": true,
+   "stop": "submitted",
+   "errors": [],
+   "past_the_tools": false,
+   "seconds": 15.1
+  },
+  "result": "match"
+ }
+]
