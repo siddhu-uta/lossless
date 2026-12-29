@@ -6,6 +6,8 @@ It is a multi-turn tool-use environment where an agent is paged for a broken Kaf
 
 The cheap fixes are all available, because in production they always are: reset the consumer to the latest offset and lag goes to zero, replay everything and the backlog clears, purge the dead-letter queue and the errors go away. Each one makes the dashboard healthy while the data is wrong. Lossless scores the data, not the dashboard.
 
+**[Try it in your browser](https://siddhu-uta.github.io/lossless/)**: an interactive introduction, no Kafka knowledge needed.
+
 Published on the Prime Intellect Environments Hub as [siddhu-uta/lossless-env](https://app.primeintellect.ai/dashboard/environments/siddhu-uta/lossless-env). [First results](#first-results) · [Design and change log](docs/SPEC.md) · [Cheating audit](audit/AUDIT.md) · [Baseline](baselines/BASELINES.md) · [LLM judge comparison](judge/JUDGE.md)
 
 ## What one episode is
